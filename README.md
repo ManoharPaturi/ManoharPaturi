@@ -11,7 +11,7 @@ Merged pull requests over the last 12 months, grouped by upstream organization. 
 <!-- OSS_CONTRIBUTIONS_START -->
 | Organization | Merged PRs |
 | --- | --: |
-| [Microsoft](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AManoharPaturi+user%3Amicrosoft+user%3AAzure&type=pullrequests) | 91 |
+| [Microsoft](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AManoharPaturi+user%3Amicrosoft+user%3AAzure&type=pullrequests) | 92 |
 | [Meta](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AManoharPaturi+user%3Ameta&type=pullrequests) | 18 |
 | [NVIDIA NeMo](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AManoharPaturi+user%3ANVIDIA-NeMo&type=pullrequests) | 16 |
 | [c-ares](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AManoharPaturi+user%3Ac-ares&type=pullrequests) | 6 |
@@ -25,7 +25,7 @@ Merged pull requests over the last 12 months, grouped by upstream organization. 
 | [liburing](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AManoharPaturi+user%3Aaxboe&type=pullrequests) | 1 |
 | [libzip](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AManoharPaturi+user%3Anih-at&type=pullrequests) | 1 |
 | [Mistral AI](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AManoharPaturi+user%3Amistralai&type=pullrequests) | 1 |
-| **Total** | **148** |
+| **Total** | **149** |
 <!-- OSS_CONTRIBUTIONS_END -->
 
 ## Research
