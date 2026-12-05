@@ -68,6 +68,11 @@
     {
       "display": "Google DeepMind",
       "owners": ["google-deepmind"]
+    },
+    {
+      "display": "Google",
+      "owners": ["google"],
+      "note": "approved 2026-12-05; upstream repository is google/nsjail; first counted merges are #348 and #349"
     }
   ],
   "exclude_owners": [
