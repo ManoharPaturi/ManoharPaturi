@@ -14,7 +14,7 @@ Merged pull requests over the last 12 months, grouped by upstream organization. 
 | [Microsoft](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AManoharPaturi+user%3Amicrosoft+user%3AAzure&type=pullrequests) | 97 |
 | [Meta](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AManoharPaturi+user%3Ameta&type=pullrequests) | 18 |
 | [NVIDIA NeMo](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AManoharPaturi+user%3ANVIDIA-NeMo&type=pullrequests) | 16 |
-| [c-ares](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AManoharPaturi+user%3Ac-ares&type=pullrequests) | 7 |
+| [c-ares](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AManoharPaturi+user%3Ac-ares&type=pullrequests) | 8 |
 | [liburing](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AManoharPaturi+user%3Aaxboe&type=pullrequests) | 4 |
 | [json-c](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AManoharPaturi+user%3Ajson-c&type=pullrequests) | 3 |
 | [nDPI](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AManoharPaturi+user%3Antop&type=pullrequests) | 3 |
@@ -26,7 +26,7 @@ Merged pull requests over the last 12 months, grouped by upstream organization. 
 | [libjxl](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AManoharPaturi+user%3Alibjxl&type=pullrequests) | 1 |
 | [libzip](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AManoharPaturi+user%3Anih-at&type=pullrequests) | 1 |
 | [Mistral AI](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AManoharPaturi+user%3Amistralai&type=pullrequests) | 1 |
-| **Total** | **160** |
+| **Total** | **161** |
 <!-- OSS_CONTRIBUTIONS_END -->
 
 ## Research
