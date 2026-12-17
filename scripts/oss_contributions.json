@@ -73,6 +73,16 @@
       "display": "Google",
       "owners": ["google"],
       "note": "approved 2026-12-05; upstream repository is google/nsjail; first counted merges are #348 and #349"
+    },
+    {
+      "display": "Ada",
+      "owners": ["ada-url"],
+      "note": "approved 2026-12-17; upstream repository is ada-url/ada; first counted merge is #1395"
+    },
+    {
+      "display": "fastfloat",
+      "owners": ["fastfloat"],
+      "note": "approved 2026-12-17; upstream repository is fastfloat/fast_float; first counted merge is #446"
     }
   ],
   "exclude_owners": [
@@ -82,7 +92,8 @@
     "Hepsiba-Software-Solutions",
     "Pushpak731",
     "bodapatisaikrishna",
-    "init-club"
+    "init-club",
+    "V4Unit"
   ],
   "exclude_repos": []
 }
