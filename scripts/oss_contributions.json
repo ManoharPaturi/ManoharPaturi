@@ -83,6 +83,11 @@
       "display": "fastfloat",
       "owners": ["fastfloat"],
       "note": "approved 2026-12-17; upstream repository is fastfloat/fast_float; first counted merge is #446"
+    },
+    {
+      "display": "glaze",
+      "owners": ["stephenberry"],
+      "note": "approved 2026-12-31; upstream repository is stephenberry/glaze; first counted merges are #3212 and #3213"
     }
   ],
   "exclude_owners": [
